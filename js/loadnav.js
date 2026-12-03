@@ -145,7 +145,8 @@ function loadNav(activePage) {
   // 项目下拉内容（示例）
   var projectsDropdownItems = [
     { text: 'LucheOS', href: '/projects/lucheos/' },
-    { text: 'LucheShell', href: '/projects/lucheshell/' }
+    { text: 'LucheShell', href: '/projects/lucheshell/' },
+    { text: 'Minecraft Toolbox', href: '/projects/mctb'}
   ];
 
   // 遍历菜单项并创建链接
